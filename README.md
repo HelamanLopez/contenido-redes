@@ -9,12 +9,13 @@ Carpeta unica donde Helaman Lopez deja los videos listos. Un archivo = un video 
 - verdades-que-duelen/carruseles/: imagenes de carrusel de Instagram.
 - datos-finanzas/videos/: videos verticales de Helaman Lopez | Datos + Finanzas. Salen en TikTok @helamanl y YouTube Shorts.
 - oracion-de-hoy/piezas/: piezas verticales 1080x1920 (manana, mediodia, tarde, noche).
+- curiosidades-de-la-biblia/guiones/: guiones de los Shorts de Curiosidades de la Biblia (en revision).
 
 ## Como nombrar
 
 AAAA-MM-DD-tema.mp4 (solo minusculas, sin espacios). Ejemplo: 2026-12-30-mi-suegro-vendio-la-casa.mp4
 
-## Horarios de publicación
+## Horarios de publicacion
 
 - Verdades que Duelen: Instagram reels 7pm, YouTube Shorts 8pm, TikTok 9pm (diario).
 - Datos + Finanzas: martes 7pm.
