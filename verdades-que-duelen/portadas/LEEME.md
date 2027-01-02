@@ -1,0 +1,1 @@
+Aqui van las portadas (9x16, 1x1, 16x9) de los reels de Verdades que Duelen. Nombre: AAAA-MM-DD-tema-portada-FORMATO.png.
